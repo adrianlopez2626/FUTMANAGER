@@ -28,7 +28,7 @@ chmod +x mvnw
 ./mvnw spring-boot:run
 ```
 
-El backend arranca en **http://localhost:8080**
+El backend arranca en **http://localhost:9090**
 
 ### 3. Ejecutar el Frontend
 
