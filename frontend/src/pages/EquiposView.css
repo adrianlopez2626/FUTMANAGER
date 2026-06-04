@@ -1,0 +1,54 @@
+.equipos-toolbar {
+    margin-bottom: 24px;
+}
+
+.equipos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.equipo-card {
+    position: relative;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.equipo-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(245, 200, 66, 0.1);
+}
+
+.equipo-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.equipo-icon {
+    font-size: 2rem;
+}
+
+.equipo-del {
+    position: static;
+    opacity: 0;
+    transition: opacity 0.25s;
+}
+
+.equipo-card:hover .equipo-del {
+    opacity: 1;
+}
+
+.equipo-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.equipo-liga {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}

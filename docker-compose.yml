@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  mysql-db:
+    image: mariadb:10.11
+    container_name: futmanager_mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: admin123
+      MARIADB_DATABASE: futmanager
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
